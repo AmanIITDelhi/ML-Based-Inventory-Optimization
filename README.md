@@ -85,3 +85,37 @@ Aman Kumar
 **Focus Areas:** Machine Learning | Supply Chain Analytics | Inventory Optimization | Operations Research
 
 **GitHub:** https://github.com/AmanIITDelhi
+
+## Advanced Inventory Analytics
+
+### ABC Analysis
+Classified 100 products based on annual consumption value:
+- A: 69 products
+- B: 20 products
+- C: 11 products
+
+### XYZ Analysis
+Analyzed demand variability using the Coefficient of Variation (CV). All 100 products were classified as X due to relatively stable demand in the synthetic dataset.
+
+### ABC-XYZ Classification
+Combined financial importance and demand stability to develop inventory management strategies.
+
+| Category | Products | Strategy |
+|---|---:|---|
+| AX | 69 | High monitoring and automated replenishment |
+| BX | 20 | Periodic review and standard replenishment |
+| CX | 11 | Simple replenishment and bulk ordering |
+
+### Advanced Dashboard Visualizations
+
+**ABC-XYZ Product Distribution**
+
+![ABC-XYZ Distribution](abc_xyz_distribution.png)
+
+**Top 10 Products by Reorder Point**
+
+![Reorder Point Dashboard](top_10_reorder_point_dashboard.png)
+
+**Top 10 Products by EOQ**
+
+![EOQ Dashboard](top_10_eoq_dashboard.png)
