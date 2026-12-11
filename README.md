@@ -1,6 +1,5 @@
 # ML-Based-Inventory-Optimization
 Machine Learning-based demand forecasting and inventory optimization using Safety Stock, Reorder Point, and EOQ.
-# ML-Based Inventory Optimization
 
 A machine learning-based inventory decision-support project that combines demand prediction with classical inventory management techniques to calculate Safety Stock, Reorder Point (ROP), and Economic Order Quantity (EOQ).
 
